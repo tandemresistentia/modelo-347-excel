@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>De Excel al fichero del modelo 347 (2026)</title><meta name="description" content="Convierta su hoja de Excel en el fichero del modelo 347 para importarlo en la Agencia Tributaria. Los datos no salen del navegador."><link rel="stylesheet" href="style.css">
+<nav><a href="index.html">Crear fichero</a><a href="plazo-modelo-347.html">Plazo 2027</a><a href="excel-modelo-347.html">Preparar el Excel</a><a href="importar-fichero-modelo-347.html">Importar en la AEAT</a><a href="operaciones-excluidas-347.html">Qué no incluir</a></nav>
+<main>
+<h1>De Excel al fichero del modelo 347</h1>
+<p>Suba una hoja de Excel o CSV y descargue un fichero de prueba para importar en el formulario 347 de la Agencia Tributaria. <b>Sus datos no salen de este navegador.</b></p>
+<p class="note"><b>No hemos probado el fichero en la Sede de la Agencia Tributaria.</b> Compruébelo usted: descargue el fichero de prueba, impórtelo en el formulario del 347 y pulse «Validar» (<a href="importar-fichero-modelo-347.html">cómo hacerlo</a>).<br>Es una prueba gratuita: el fichero lleva como máximo 3 registros. El fichero completo todavía no está disponible.</p>
+<div class="stop">
+<h2>Antes de empezar: casos que NO cubre</h2>
+<p>Si le afecta alguno, el fichero quedaría <b>incompleto o mal</b>. Use el formulario de la Agencia Tributaria, su programa de contabilidad o su asesoría.</p>
+<ul>
+<li>Es <b>arrendador</b> de locales de negocio (hay que detallar cada inmueble).</li>
+<li>Aplica el <b>criterio de caja</b> del IVA, o compra a proveedores que lo aplican.</li>
+<li>Ha <b>vendido inmuebles</b> sujetos a IVA.</li>
+<li>Tiene <b>seguros</b>, cobros por cuenta de terceros, subvenciones, agencia de viajes o depósito distinto del aduanero.</li>
+<li>Declara a personas o empresas <b>no residentes</b> sin NIF español.</li>
+<li>Es una entidad sin actividad económica o una comunidad de propietarios (usan otras claves).</li>
+</ul>
+<p>Además: quien lleva los libros de IVA por el <b>SII</b> no presenta el 347, y algunos contribuyentes en módulos tampoco (<a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/8-declaraciones-informativas/8_2-declaracion-anual-operaciones-terceros-347.html" rel="noreferrer">AEAT</a>). <a href="operaciones-excluidas-347.html">Revise también qué operaciones no van en el 347</a>.</p>
+<label><input type="checkbox" id="ok"> He leído la lista y ninguno de estos casos se me aplica.</label>
+</div>
+<h2>Su hoja</h2>
+<p>Columnas: NIF, Nombre, Provincia (01 a 52), Clave (A compras, B ventas), T1, T2, T3, T4 (con IVA). Opcionales: Metálico (cobrado, clave B), Alquiler local (X, si usted es el inquilino, clave A), Inversión sujeto pasivo (X, clave A). <a href="plantilla-347.csv" download>Descargar plantilla</a></p>
+<form id="f">
+<label>NIF del declarante <input name="nif" required></label>
+<label>Nombre o razón social <input name="name" required></label>
+<label>Ejercicio <input name="year" value="2026" required></label>
+<label>Teléfono de contacto (9 cifras) <input name="phone" required></label>
+<label>Persona de contacto <input name="contact" required></label>
+<label>Número de declaración (13 cifras, empieza por 347) <input name="id" value="3470000000001" required></label>
+<label>Hoja (.xlsx o .csv) <input type="file" name="file" accept=".xlsx,.csv,.txt" required></label>
+<button id="go" disabled>Revisar y crear fichero</button>
+</form>
+<div id="out" aria-live="polite"></div>
+</main>
+<footer>Herramienta independiente, sin relación con la Agencia Tributaria. No es asesoramiento fiscal. <a href="condiciones.html">Aviso y privacidad</a></footer>
+<script src="core.js"></script><script src="app.js"></script>
+</html>
